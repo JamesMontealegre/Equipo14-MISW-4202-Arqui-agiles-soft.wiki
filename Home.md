@@ -10,4 +10,4 @@
 # Secciones #
 [Definición historias de arquitectura](https://github.com/JamesMontealegre/Equipo14-MISW-4202-Arqui-agiles-soft/wiki/Definici%C3%B3n-historias-de-arquitectura)
 
-[Historias de usuario - Disponibilidad](https://github.com/JamesMontealegre/Equipo14-MISW-4202-Arqui-agiles-soft/wiki/Definici%C3%B3n-historias-de-arquitectura)
+[Historias de usuario - Disponibilidad](https://github.com/JamesMontealegre/Equipo14-MISW-4202-Arqui-agiles-soft/wiki/Disponibilidad)
