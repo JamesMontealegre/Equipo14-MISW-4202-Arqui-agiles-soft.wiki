@@ -8,4 +8,4 @@
 
 
 # Secciones #
-[Definición historias de arquitectura](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202311-Backend-Grupo10/wiki/Visi%C3%B3n-del-Proyecto)
+[Definición historias de arquitectura](https://github.com/JamesMontealegre/Equipo14-MISW-4202-Arqui-agiles-soft/wiki/Definici%C3%B3n-historias-de-arquitectura)
