@@ -1,7 +1,7 @@
-[## Listado de historias de usuario 
+## Listado de historias de usuario 
 
 | Identificador          | Nombre          | Descripción     | Responsable | 
 |------------------------|-----------------|-----------------|-------------|
-| [HU000](HU000)         | Agregar vehiculo| Como usuario de AutoPerfecto quiero agregar un nuevo vehiculo a mi lista para llevar a cabo todos sus trámites| @Usuario    | 
-| [HU001](HU001) | Listar vehículos | Como usuario de AutoPerfecto quiero listar todos los vehículos para conocer su estado y facilitar su gestión, entre otros| @Usuario    |
-| [HU002](HU002) | Ver información del vehiculo | Como usuario de AutoPerfecto quiero ver la información de un vehiculo para conocer en detalle sus procesos, mantenimientos entre otros | @Usuario    | ](https://github.com/JamesMontealegre/Equipo14-MISW-4202-Arqui-agiles-soft/wiki/Disponibilidad#listado-de-historias-de-usuario)
+| [HU000](HU000)         | Disponibilidad offline| Como usuario de CCP quiero que la aplicación opere fuera de línea y restablezca una vez esté en linea nuevamente el estado del sistema para continuar el desarrollo de actividades en caso de fallas en las comunicaciones.| @Usuario    | 
+| [HU001](HU001) | Disponibilidad calculo de rutas| Como de CCP quiero que el sistema este disponible todas las noches de lunes a viernes para realizar los cálculos de las rutas de entrega del día siguiente.| @Usuario    |
+| [HU002](HU002) | Disponibilidad consultas y recepción pedidos | Como usuario de CCP quiero que el sistema este altamente disponible de lunes a viernes entre las 7 a.m y las 5 p.m para  realizar consultas y recepción de pedidos.| @Usuario    | 
