@@ -1,3 +1,3 @@
-# Historias de aquietectura
-### Historias para Disponibilidad
-### Historias para Seguirdad
+## [1. Historias de aquietectura]
+* [1.2 Historias para Disponibilidad]()
+* [1.3 Historias para Seguirdad]()
